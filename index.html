@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+ <html lang="sv">
+
+     <head>
+         <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-widht, initial-scale=1.0">
+         <title>Individuell uppgift</title>
+         <link rel="stylesheet" href="stylesheet.css">
+     </head>
+
+     <body>
+         <header>
+             <img src="MG_logga.svg" alt="Logga Mat-Glädje">
+         </header>
+        
+         <!-- Hamburgermenyn -->
+         <div id="ham-menu">
+             <input type="checkbox" id="menu-toggle" />
+             <label for="menu-toggle" class="menu-icon">&#9776;</label>
+          
+             <nav class="ham-menu">
+                 <ul>
+                     <li><a href="#">Hem</a></li>
+                     <li><a href="#">Nyheter</a></li>
+                     <li><a href="#">Debatt</a></li>
+                     <li><a href="#">Livsmedel</a></li>
+                     <li><a href="#">Prenumerera</a></li>
+                     <li><a href="#">Sök artiklar</a></li>
+                 </ul>
+             </nav>
+         </div>
+
+         <!-- Navigerings-menyn på större skärmar. -->
+         <nav class="larger-device">
+             <ul>
+                 <li><a href="#">Hem</a></li>
+                 <li><a href="#">Nyheter</a></li>
+                 <li><a href="#">Debatt</a></li>
+                 <li><a href="#">Livsmedel</a></li>
+                 
+                 <div class="btn">
+                     <button id="pre-btn">Prenumerera</button>
+                     <div class="search-input">
+                         <input placeholder="Sök artikel..." />
+                         <img src="search.svg" alt="">
+                     </div>
+                     <button id="search-btn">Sök</button>
+                 </div>
+             </ul>
+         </nav>
+
+         <!-- HERO -sektion -->
+         <div class="hero-section">
+             <div class="hero">
+                 <img src="groceries.jpg" alt="Matkasse fylld av varor">
+                 <div>
+                     <h1>Matglädje</h1>
+                     <p class="hero-content">...betyder njutning av mat, att finna glädje i att äta och laga mat genom
+                     att använda alla sinnen och se måltiden som en positiv och hälsofrämjande aktivitet. Med bra mat
+                     blir du piggare, orkar mer och det är lättare att hålla sig frisk, både nu och i framtiden. <br>
+                     Här hos oss på Matglädje har vi samlat nyheter och fakta för att inspirera alla som vill hitta sin
+                     matglädje. </p>
+                 </div>
+             </div>
+         </div>
+
+         <!-- Blocket för Main-innehållet -->
+         <section class="main-wrapper">
+             <div class="main">
+                 <article class="main-content">
+                     <span class="description">Senaste Nyheterna </span>
+                     <h2 style="clear:right">Allt du behöver veta om kolhydrater och träning</h2>
+                     <div class="clearfix">
+                         <img id="img-main1" src="trana.jpg" alt="Bild på kolhydrater och träningsredskap." width="300px">
+                         <p><strong><i>25 oktober 2025</i></strong><br>
+                         Ska vi få ut max när vi tränar eller tävlar behöver kroppen ha tillgång till kolhydrater som
+                         energikälla. Men hur lägger man bäst upp sitt kolhydratintag? Vad är viktigast att tänka på
+                         innan, under och efter träning/tävling?
+                         Kolhydrater är ett viktigt bränsle i samband med träning och tävling. Historiskt har fokus legat
+                         på att säkerställa en hög nivå av muskelglykogen (ett sätt kroppen lagrar kolhydrater på) innan
+                         arbetet påbörjats, exempelvis med hjälp av kolhydratladdning. Idag har fokus kring kolhydrater breddats
+                         till att även inbegripa kolhydratintag under det fysiska arbetet och den efterföljande
+                         återhämtningen. Hur bör man lägga upp sitt kolhydratintag – före, under och efter träning och tävling? 
+                         Vilka typer av kolhydrater funkar bäst? Vilka mängder behöver man få i sig för att optimera prestationen?
+                         Denna artikel ger svar och rekommendationer runt dessa frågor utifrån den samlade kunskap som idag finns 
+                         kring kolhydrater och träning för vuxna.</p>
+                     </div>
+                     <a href="https://www.idrottsforskning.se/allt-du-behover-veta-om-kolhydrater-och-traning/">Gå till artikeln</a>
+                 </article>
+
+                 <article class="main-content">
+                     <h2 style="clear:right">Aladdinasken krymper - och blir dyrare!</h2>
+                     <div class="clearfix">
+                         <img id="img-main2" src="aladdin.jpg" width="300px" alt="Bild på Aladdin-chokladask.">
+                         <p><strong><i>29 september 2025</i></strong><br>
+                         Det är inte riktigt jul förrän någon öppnad Aladdinasken - och blir besviken. Mindre choklad till ett 
+                         högre pris. När årets Aladdinask nu landar i butikerna märker många att den älskade klassikern inte
+                         riktigt är sig lik. Förpackningen har blivit lättare men inte billigare. Tvärtom! Nu väger asken 410g 
+                         och kostar 129 kronor istället för att väga 500g och kosta 119 kronor.</p>
+                     </div>
+                     <a href="https://www.godare.se/artiklar/matnyheter/a/0VPxBg/aladdinasken-krymper-och-blir-dyrare">Gå till artikeln</a>
+                 </article>
+
+                 <article class="main-content">
+                     <h2 style="clear:right">Äta klimatsmart?</h2>
+                     <div class="clearfix">
+                         <img id="img-main3" src="one-planet-plate.jpg" width="400px" alt="Märkning för klimatsmarta produkter.">
+                         <p><strong><i>27 september 2025</i></strong><br>
+                         Maten vi äter påverkar planeten vi bor på och de val vi gör kan göra stor skillnad. Håll utkik efter rätt 
+                         märkningar och vertifiering. Förutom att göra planeten en tjänst kan du även spara pengar samtidigt.</p>
+                     </div>
+                     <a href="https://www.wwf.se/mat-och-jordbruk/vad-ska-jag-ata/#klimatsmart-mat">Gå till artikeln</a>
+                 </article>
+
+                 <article class="main-content">
+                     <h2 style="clear:right">Import av ekologiska produkter inom EU</h2>
+                     <div class="clearfix">
+                         <img id="img-main4" src="EU-Ekologiskt.jpg" width="300px" alt="Bild på EU-logga för Ekologiska produkter.">
+                         <p><strong><i>24 september 2025</i></strong><br>
+                         För att livsmedel ska få säljas som ekologiska måste särskilda regler vara uppfyllda. Hur produktionen och
+                         kontrollen ska gå till finns beskrivet i förordning (EU) 2018/848 som alla medlemsstater i EU måste följa.
+                         Reglerna kompletteras av nationella bestämmelser genom Livsmedelsverkets föreskrifter (LIVSFS 2021:12) om
+                         kontroll av ekologisk produktion.</p>
+                     </div>
+                     <a href="#">Gå till artikeln</a>
+                 </article>
+             </div>
+
+             <!-- Sidebar -->    
+             <aside>
+                 <span class="description">Populära artiklar</span>
+
+                 <a href="#"><h3>Nytt Nyhetsbrev ute nu!</h3></a>
+                 <img src="MG_logga.svg" width="180px" alt="Logga Mat-Glädje">
+                 <p>Missa inget, anmäl dig till våra nyhetsbrev!</p>
+
+                 <a href="#"><h3>Kändiskocken</h3></a>
+                 <p>Tareq Taylor lanserar exklusiv Riesling...</p>
+                 <img src="Foto.jpg" width="250px" alt="Bild på Tareqs vinflaska">
+
+                 <a href="#"><h3>Höstens trender...</h3></a>
+                 <p>En stark trend i höst är att laga mat baserad på lokala och säsongsbetonade råvaror.</p>
+
+                 <a href="#"><h3>Färre måltidslösningar inom hemtjänsten</h3></a>
+                 <p>Försämringar för äldre visar ny kartläggning av kommunernas måltider.</p>
+
+                 <a href="#"><h3>5 dolda ämnen i maten du bör undvika</h3></a>
+                 <p>Att navigera genom livsmedelsbutikernas hyllor kan vara som att lösa ett mysterium. Många produkter
+                 innehåller tillsatser som påverkar smak, färg och hållbarhet.</p>
+
+                 <a href="#"><h3 class="selector">Nominera Årets matbluff 2025</h3></a>
+                 <p>"Årets matbluff" är en påminnelse om hur viktigt det är att läsa det finstilta på förpackningarna och
+                 ställa kritiska frågor till livsmedelsproducenterna. Vill du vara med och rösta fram årets vinnare?"</p>
+             </aside>
+         </section>
+
+         <!-- Sub-content -->
+         <section class="sub-articles">
+             <div class="sub-content">
+                 <h4>Globala trender</h4>
+                 <img src="mexikansk mat.png" width="300px" alt="Bild på mat.">
+                 <button>Läs mer om trender</button>
+             </div>
+             <div class="sub-content">
+                 <h4>Event och mässor</h4>
+                 <img src="massa.jpeg" width="300px" alt="Bild från en matmässa.">
+                 <button>Få information om datum</button>
+             </div>
+             <div class="sub-content">
+                 <h4>Receptarkiv</h4>
+                 <img src="receptarkiv.jpg" width="300px" alt="Bild på mat.">
+                 <button>Sök i receptarkivet</button>
+             </div>
+             <div class="sub-content">
+                 <h4>Köksredskap</h4>
+                 <img src="25309_env_4.jpg" width="300px" alt="Bild på köksredskap.">
+                 <button>Köp nya köksredskap</button>
+             </div>
+         </section>
+         
+         <!-- Footer -->
+         <footer>
+             <p id="copyright">&copy;2025 Matglädje</p>
+             <a href="#">Om Matglädje</a>
+             <a href="#">Frågor & Svar</a>
+             <a href="#">Annonsera</a>
+             <a href="#">Tipsa oss</a>
+            
+             <span>
+                 <p><strong>Besök oss på Sociala Medier</strong></p>
+                 <a href="#">Instagram</a>
+                 <a href="#">Facebook</a>
+                 <a href="#">LinkedIn</a>
+             </span>
+         </footer>
+     </body>
+
+</html>
