@@ -252,6 +252,9 @@ span {
     flex-direction: column;
 } 
 
+footer a {
+    padding-left: 0.5rem;
+}
 
 /*  Media Queries brytpunkt 1 av 5  */
 
