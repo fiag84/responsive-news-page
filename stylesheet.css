@@ -360,12 +360,14 @@ span {
         color: white;
     }
     
-    /* Blocket Main */
+
+    /*HERO-sektionen*/
     .hero {
         padding: 2rem 6rem 5rem 2rem;
         border-top: none;
     }
 
+    /* Blocket Main */
     .main-wrapper {
         display: flex;
         flex-direction: row;
@@ -492,7 +494,22 @@ span {
         max-width: 1700px;
         margin: auto;
     }
-   
+
+    /* HERO-sektionen */
+        .hero-section {
+        margin-right: 30rem;
+    }
+
+    .hero {
+        margin-left: 20rem;
+        margin-right: 1rem;
+    }
+
+    .hero-content {
+        padding-right: 0.2rem;
+        font-size: larger;  
+    }
+
     /* Blocket Main */
     .main {
         margin-left: 18rem;
